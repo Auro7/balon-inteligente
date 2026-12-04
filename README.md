@@ -1,6 +1,6 @@
 # ⚽ Balón Inteligente
 
-![Portada](docs/img/portada.jpg)
+![Portada](portada.jpg)
 
 **Proyecto Regional A** · Aurora Paola Menéndez Machaen
 
@@ -23,7 +23,7 @@ Placa electrónica (PCB) diseñada en **Altium Designer** para un balón de fút
 
 ## 🧩 Componentes
 
-![Componentes](docs/img/componentes.jpg)
+![Componentes](componentes.jpg)
 
 | # | Componente | Función |
 |---|---|---|
@@ -37,7 +37,7 @@ Placa electrónica (PCB) diseñada en **Altium Designer** para un balón de fút
 | — | Capacitores SMD 100 nF, 4.7 µF y 10 µF (0805) | Desacoplo y filtrado |
 | — | Interruptor deslizable SPDT | Encendido / apagado |
 
-La lista completa con designadores está en [`hardware/bom/BOM.csv`](hardware/bom/BOM.csv).
+La lista completa con designadores está en [`BOM.csv`](BOM.csv).
 
 ---
 
@@ -47,8 +47,8 @@ PCB de dos caras: los sensores, el microcontrolador y el MT3608 van en la cara s
 
 | | Cara superior | Cara inferior |
 |---|---|---|
-| **Placa vacía** | ![Top vacía](docs/img/pcb_top_vacia.png) | ![Bottom vacía](docs/img/pcb_bottom_vacia.png) |
-| **Con componentes (3D)** | ![Top ensamblada](docs/img/pcb_top_ensamblada.png) | ![Bottom ensamblada](docs/img/pcb_bottom_ensamblada.png) |
+| **Placa vacía** | ![Top vacía](pcb_top_vacia.png) | ![Bottom vacía](pcb_bottom_vacia.png) |
+| **Con componentes (3D)** | ![Top ensamblada](pcb_top_ensamblada.png) | ![Bottom ensamblada](pcb_bottom_ensamblada.png) |
 
 ---
 
@@ -84,26 +84,17 @@ Redes principales del esquemático: `3V3`, `GND`, `SDA`, `SCL`.
 
 ---
 
-## 📁 Estructura del repositorio
+## 📁 Archivos del repositorio
 
-```
-balon-inteligente/
-├── hardware/
-│   ├── altium/
-│   │   ├── Proyecto Balon Inteligente.PrjPcb   ← abrir este archivo
-│   │   ├── Esquematico - Balon.SchDoc
-│   │   ├── Balon InteligentePCB1.PcbDoc
-│   │   ├── MPU6050.SchLib
-│   │   └── MPU6050.PcbLib
-│   └── bom/
-│       └── BOM.csv
-├── firmware/                                    ← código del ESP32-S3
-├── docs/
-│   ├── Presentacion_Balon_Inteligente.pdf
-│   └── img/
-├── LICENSE
-└── README.md
-```
+| Archivo | Qué es |
+|---|---|
+| `Proyecto Balon Inteligente.PrjPcb` | **Proyecto de Altium** (abrir este) |
+| `Esquematico - Balon.SchDoc` | Esquemático |
+| `Balon InteligentePCB1.PcbDoc` | Diseño de la placa |
+| `MPU6050.SchLib` / `MPU6050.PcbLib` | Librería del sensor MPU-6050 |
+| `BOM.csv` | Lista de materiales |
+| `Presentacion_Balon_Inteligente.pdf` | Presentación del proyecto |
+| `*.png` / `*.jpg` | Imágenes de la placa y portada |
 
 ---
 
@@ -114,7 +105,7 @@ balon-inteligente/
    ```bash
    git clone https://github.com/<tu-usuario>/balon-inteligente.git
    ```
-3. Abre `hardware/altium/Proyecto Balon Inteligente.PrjPcb`.
+3. Abre `Proyecto Balon Inteligente.PrjPcb`.
 
 > **Nota sobre librerías:** las librerías del XIAO, el VL53L0X, las terminales TE 284391-2 y el MT3608 se descargaron de los fabricantes y no están en este repositorio. Las huellas ya vienen incluidas dentro del `.SchDoc` y el `.PcbDoc`, así que el diseño abre y se ve completo. Solo si quieres editar esos símbolos tendrás que descargar las librerías de nuevo.
 
