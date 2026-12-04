@@ -1,0 +1,18 @@
+# Altium Designer: archivos temporales e historial local
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.$$$
+*.~*
+*.bak
+*.Dat
+*.LOG
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

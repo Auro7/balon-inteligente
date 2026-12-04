@@ -1,0 +1,13 @@
+Designador,Cantidad,Componente,Valor / Modelo,Encapsulado,Notas
+U1,1,Microcontrolador,Seeed Studio XIAO ESP32-S3,Módulo THT,Wi-Fi + Bluetooth 5; maestro I2C
+M1,1,IMU (acelerómetro + giroscopio),MPU-6050 (módulo GY-521),Módulo 8 pines,I2C
+B1,1,Sensor de distancia ToF,VL53L0X (módulo),Módulo 6 pines,I2C
+J2,1,Convertidor elevador (boost),MT3608,Módulo micro USB,2-24 V entrada / 5-28 V salida / 2 A
+SW1,1,Interruptor deslizable,SPDT 3 pines,THT,Encendido / apagado
+"OUT+, OUT-",2,Terminal de conexión,TE 284391-2,THT,Entrada desde el cargador TP4056
+R1-R2,2,Resistencia (pull-up I2C),4.7 kΩ,SMD 0402,SDA / SCL
+"C1, C3",2,Capacitor de desacoplo,100 nF,SMD 0805,
+C2,1,Capacitor,10 µF,SMD 0805,
+C4,1,Capacitor,4.7 µF,SMD 0805,
+—,1,Cargador de batería,TP4056 (módulo HW-373),Módulo USB-C,Fuera del esquemático; va en la cara inferior
+—,1,Batería,LiPo 3.7 V,—,Conector JST

@@ -1,0 +1,9 @@
+# Archivos binarios de Altium: no intentar diff ni conversión de fin de línea
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.PrjPcb text eol=crlf
+*.pdf binary
+*.png binary
+*.jpg binary
